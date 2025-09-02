@@ -7,6 +7,7 @@ data class Pokemon (
     val hp : String
 )
 
+//comentario de ejemplo
 fun getPokemons(): List<Pokemon> = listOf(Pokemon(1,"Bulbasaur", "https://img.pokemondb.net/artwork/large/bulbasaur.jpg", "45"),
     Pokemon(2,"Charmander", "https://img.pokemondb.net/artwork/large/charmander.jpg", "39"),
     Pokemon(3,"Weedle", "https://img.pokemondb.net/artwork/large/weedle.jpg", "40"),
